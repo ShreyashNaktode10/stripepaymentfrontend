@@ -1,0 +1,14 @@
+<div class="checkout-container">
+  <h2>Buy T-shirt — $20.00</h2>
+
+  <label>Card Details</label>
+  <div #cardElement id="card-element"></div>
+
+  <button (click)="pay()" [disabled]="processing">
+    {{ processing ? 'Processing...' : 'Pay $20' }}
+  </button>
+
+  <div *ngIf="message" class="message-error">
+    {{ message }}
+  </div>
+</div>

@@ -1,0 +1,25 @@
+.checkout-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+}
+
+#card-element {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  font-size: 16px;
+}
+
+.message-error {
+  margin-top: 12px;
+  color: #b00020;
+}
